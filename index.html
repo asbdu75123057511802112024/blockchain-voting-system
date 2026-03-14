@@ -2,9 +2,104 @@
 <html>
 <head>
 <title>Blockchain Voting System</title>
+
+<style>
+body{
+font-family: Arial;
+text-align:center;
+background:#f2f2f2;
+}
+
+.container{
+width:350px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:8px;
+margin-top:80px;
+box-shadow:0 0 10px gray;
+}
+
+input{
+width:90%;
+padding:8px;
+margin:8px;
+}
+
+button{
+padding:10px 20px;
+background:#4CAF50;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#45a049;
+}
+</style>
+
+<script>
+function showOTP(){
+document.getElementById("register").style.display="none";
+document.getElementById("otp").style.display="block";
+}
+
+function verifyOTP(){
+document.getElementById("otp").style.display="none";
+document.getElementById("login").style.display="block";
+}
+
+function loginUser(){
+document.getElementById("login").style.display="none";
+document.getElementById("vote").style.display="block";
+}
+
+function voteDone(){
+alert("Vote submitted successfully!");
+}
+</script>
+
 </head>
+
 <body>
-<h1>Welcome to Blockchain Voting System</h1>
-<p>This is my project website.</p>
+
+<div class="container">
+
+<!-- Register Page -->
+<div id="register">
+<h2>Register</h2>
+<input type="text" placeholder="Name"><br>
+<input type="email" placeholder="Email"><br>
+<input type="password" placeholder="Password"><br>
+<button onclick="showOTP()">Register</button>
+</div>
+
+<!-- OTP Page -->
+<div id="otp" style="display:none;">
+<h2>OTP Verification</h2>
+<input type="text" placeholder="Enter OTP"><br>
+<button onclick="verifyOTP()">Verify OTP</button>
+</div>
+
+<!-- Login Page -->
+<div id="login" style="display:none;">
+<h2>Login</h2>
+<input type="text" placeholder="Username"><br>
+<input type="password" placeholder="Password"><br>
+<button onclick="loginUser()">Login</button>
+</div>
+
+<!-- Voting Page -->
+<div id="vote" style="display:none;">
+<h2>Cast Your Vote</h2>
+<button onclick="voteDone()">Candidate 1</button><br><br>
+<button onclick="voteDone()">Candidate 2</button><br><br>
+<button onclick="voteDone()">Candidate 3</button>
+</div>
+
+</div>
+
 </body>
 </html>

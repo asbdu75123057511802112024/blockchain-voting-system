@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>OTP Verification</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#667eea,#764ba2);
+margin:0;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.verify-box{
+background:white;
+padding:40px;
+width:350px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+h2{
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:12px;
+margin:15px 0;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:14px;
+text-align:center;
+letter-spacing:3px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#007bff;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+p{
+font-size:14px;
+color:#555;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="verify-box">
+
+<h2>OTP Verification</h2>
+
+<p>Enter the OTP sent to your email</p>
+
+<form method="POST" action="/verify">
+
+<input type="text" name="otp" placeholder="Enter OTP" required>
+
+<button type="submit">Verify OTP</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

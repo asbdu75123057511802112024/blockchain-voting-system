@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Voting Results</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background:#f4f6f9;
+margin:0;
+padding:0;
+}
+
+.header{
+background:#343a40;
+color:white;
+text-align:center;
+padding:15px;
+font-size:22px;
+}
+
+.container{
+width:500px;
+margin:auto;
+margin-top:60px;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.result-box{
+padding:12px;
+margin:10px 0;
+background:#e9ecef;
+border-radius:5px;
+font-size:16px;
+display:flex;
+justify-content:space-between;
+}
+
+.back-btn{
+display:block;
+text-align:center;
+margin-top:20px;
+padding:10px;
+background:#007bff;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+.back-btn:hover{
+background:#0056b3;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+Blockchain Voting System
+</div>
+
+<div class="container">
+
+<h2>Voting Results</h2>
+
+{% for r in result %}
+
+<div class="result-box">
+
+<span>{{r[0]}}</span>
+<span>{{r[1]}} Votes</span>
+
+</div>
+
+{% endfor %}
+
+<a href="/admin" class="back-btn">Back to Admin</a>
+
+</div>
+
+</body>
+</html>

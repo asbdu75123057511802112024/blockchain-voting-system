@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background:#f2f2f2;
+margin:0;
+padding:0;
+}
+
+.header{
+background:#343a40;
+color:white;
+padding:15px;
+text-align:center;
+font-size:22px;
+}
+
+.container{
+width:500px;
+margin:auto;
+margin-top:80px;
+background:white;
+padding:30px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+h2{
+margin-bottom:25px;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:12px;
+margin:10px 0;
+background:#007bff;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-size:16px;
+}
+
+.btn:hover{
+background:#0056b3;
+}
+
+.logout{
+background:#dc3545;
+}
+
+.logout:hover{
+background:#b52a37;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+Blockchain Voting System - Admin Panel
+</div>
+
+<div class="container">
+
+<h2>Admin Dashboard</h2>
+
+<a class="btn" href="/add_candidate">Add Candidate</a>
+
+<a class="btn" href="/view_candidates">View Candidates</a>
+
+<a class="btn" href="/view_votes">View Votes</a>
+
+<a class="btn" href="/admin_result">View Results</a>
+
+<a class="btn logout" href="/logout">Logout</a>
+
+</div>
+
+</body>
+</html>

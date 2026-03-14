@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Vote Candidate</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#667eea,#764ba2);
+margin:0;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.vote-box{
+background:white;
+padding:40px;
+width:400px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.candidate{
+padding:10px;
+border:1px solid #ddd;
+border-radius:5px;
+margin:10px 0;
+cursor:pointer;
+}
+
+.candidate:hover{
+background:#f5f5f5;
+}
+
+button{
+width:100%;
+padding:12px;
+margin-top:15px;
+background:#28a745;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#218838;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="vote-box">
+
+<h2>Select Candidate</h2>
+
+<form method="POST" action="/vote">
+
+{% for c in candidates %}
+
+<div class="candidate">
+
+<input type="radio" name="candidate" value="{{c[0]}}" required>
+{{c[1]}}
+
+</div>
+
+{% endfor %}
+
+<button type="submit">Submit Vote</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

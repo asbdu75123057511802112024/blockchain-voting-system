@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title><style>
+
+body{
+margin:0;
+padding:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f6f9;
+}
+
+.header{
+background:#34495e;
+color:white;
+padding:20px;
+text-align:center;
+font-size:26px;
+}
+
+.container{
+width:80%;
+margin:50px auto;
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.menu{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+width:220px;
+height:120px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+color:white;
+font-size:18px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.add{
+background:#27ae60;
+}
+
+.view{
+background:#2980b9;
+}
+
+.result{
+background:#8e44ad;
+}
+
+.logout{
+background:#e74c3c;
+}
+
+.card:hover{
+transform:scale(1.08);
+opacity:0.9;
+}
+
+.footer{
+text-align:center;
+margin-top:30px;
+}
+
+</style></head><body><div class="header">
+Blockchain Voting System - Admin Dashboard
+</div><div class="container"><div class="menu"><a href="/add_candidate" class="card add">
+Add Candidate
+</a><a href="/view_candidate" class="card view">
+View Candidates
+</a><a href="/result" class="card result">
+View Result
+</a><a href="/logout" class="card logout">
+Logout
+</a></div></div><div class="footer">
+<p>Online Voting Management System</p>
+</div></body>
+</html>
